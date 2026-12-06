@@ -11,7 +11,7 @@ lastUpdated: 2026-09-28
 すべてのワークショップで、空のフォルダーから同じ Space Quiz を構築します。学びたいツールを選ぶことも、複数のワークショップを完了してそれぞれの使い方を比較することもできます。
 
 > [!NOTE]
-> これらのワークショップは [James Montemagno][james] が作成し、[MIT License][source-license] で公開されている [First Steps with GitHub Copilot][source-lab] を基に構成されています。
+> これらのワークショップは [James Montemagno][james] が作成し、[MIT License][source-license] の下で公開されている [First Steps with GitHub Copilot][source-lab] を基に構成されています。
 
 ## ワークショップ
 
